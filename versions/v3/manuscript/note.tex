@@ -1,0 +1,233 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph coloring; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Answering Boyer, Kuenzel, Lyle and Pellico's\\
+existence question for connected well-hued graphs\\
+with $a_2=a_1+j$, $4\le j\le a_1-2$}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Boyer, Kuenzel, Lyle and Pellico's existence question (arXiv:2506.04993v1, \S5, p.~22) by constructing
+connected well-hued graphs on $2a$ vertices with $a_1=a$ and $a_2=a+j$
+for every $4\le j\le a-2$. At this order the successive positive
+differences after $a_2$ are exactly the partitions of $a-j$ with
+largest part at most $\lfloor j/2\rfloor$. Three maximum independent
+sets give the bound, and coronas of cliques joined by bridges realize
+every admissible partition.
+\end{abstract}
+
+\section{The first difference}
+
+In a finite simple graph $G$, consider the vertex sets inducing a graph
+colorable with at most $k$ colors. Maximality is by inclusion, allowing
+recoloring. Following Goddard, Kuenzel and Melville \cite[\S1]{gkm},
+we call $G$ \emph{well-hued} if for every positive integer $k$ all such
+maximal sets have the same size $a_k$. Thus $a_1$ is the independence
+number and $a_2$ is the largest order of an induced bipartite graph.
+Boyer, Kuenzel, Lyle and Pellico \cite[\S5, p.~22]{bklp} ask
+\begin{quote}
+``Additionally, does there exist a connected well-hued graph with
+$a_2=a_1+j$ for any $4\le j\le a_1-2$?''
+\end{quote}
+The answer is yes. At order $2a_1$ we can also prescribe all the later
+differences subject to one extra inequality. The preceding question
+in \cite[\S5, p.~22]{bklp} asks for a classification of connected well-hued graphs
+with $a_2=a_1+3$ and $a_1\ge4$. We consider $j\ge4$ throughout.
+
+Put $a_0=0$ and $d_k=a_k-a_{k-1}$ for $k\ge1$. Goddard, Kuenzel and
+Melville \cite[Theorem~1, pp.~4--5]{gkm} proved that the possible difference
+sequences for arbitrary well-hued graphs are the nonincreasing sequences
+of nonnegative integers eventually equal to zero. Their construction
+uses disjoint cliques. Joining these cliques can change the maximal
+independent sets. We join the cliques by bridges
+and add a leaf at every vertex. The leaves force all maximal independent
+sets to have the same size, and the bridges impose no further restriction
+on induced $k$-colorability for $k\ge2$.
+
+\begin{theorem}\label{thm:tails}
+Fix integers $4\le j\le a-2$. Consider connected well-hued graphs on
+$2a$ vertices whose maximal induced $k$-colorable subgraphs have common
+order $a_k$, with $a_1=a$ and $a_2=a+j$. The possible lists of positive
+differences $a_k-a_{k-1}$ for $k\ge3$, in increasing order of $k$,
+are exactly the nonincreasing lists of positive integers with sum $a-j$
+and largest entry at most $\lfloor j/2\rfloor$.
+\end{theorem}
+
+\newpage
+\section{The restriction from three colors}
+
+\begin{proof}[Proof of necessity]
+The differences are nonincreasing by \cite[Theorem~1, pp.~4--5]{gkm} and sum
+to $2a$ since eventually $a_k=2a$. Thus it suffices to show that
+$d_3\le j/2$.
+
+For any nonempty family of maximum independent sets, let $U$ be its
+union and $C$ its intersection. We claim that
+\[
+                    |U|+|C|=2a.
+\]
+Indeed, by the argument of Hajnal's clique lemma applied to the
+complement \cite[\S2, pp.~721--722]{hajnal}, the sum cannot decrease
+as we add sets. To see this, let $A$ be another maximum independent
+set. Each vertex of $C$ lies with each vertex of $U$ in some independent
+set of the family, so $(A\cap U)\cup C$ is independent. Hence
+\[
+ |A\cap U|+|C\setminus A|\le a=|A|,
+ \qquad |C\setminus A|\le |A\setminus U|.
+\]
+The loss from the intersection is at most the gain in the union.
+The sum starts at $2a$ for one set. It also ends at $2a$ for the
+family of all maximum independent sets. Indeed, every vertex belongs
+to a maximal independent set, which has size $a$, and every vertex
+has a neighbor belonging to such a set excluding it. Here we use
+connectedness and $2a>1$. This proves the claim.
+
+Color an induced subgraph of order $a_3$ with three colors and extend
+each color class separately to a maximal independent set $A_1,A_2,A_3$.
+Each has size $a$. Their union $U$ has order $a_3$ since a union of
+three independent sets is itself three-colorable by assigning each
+vertex to one set containing it. Likewise $|A_i\cup A_h|\le a+j$
+for each pair. Thus $|A_i\triangle A_h|=2(|A_i\cup A_h|-a)\le2j$,
+where $\triangle$ denotes symmetric difference. Every vertex in
+$U\setminus C$ belongs to exactly two of the three pairwise symmetric
+differences, where $C=A_1\cap A_2\cap A_3$. Consequently
+\[
+ 4(a_3-a)=2(|U|-|C|)=
+ \sum_{1\le i<h\le3}|A_i\triangle A_h|\le6j.
+\]
+Subtracting $a_2=a+j$ from $a_3\le a+3j/2$ gives the bound.
+\end{proof}
+
+\section{Realizing the differences}
+
+\begin{proof}[Proof of sufficiency]
+Write the prescribed list as $d_3,\ldots,d_t$, and put $d_k=0$ for
+$k>t$. Let $b=d_3$. As $a-j>0$, we have $b\ge1$. For $1\le i\le b$,
+take a clique $C_i$ of order
+\[
+ m_i=2+\bigl|\{k\ge3:d_k\ge i\}\bigr|.
+\]
+Take these cliques disjointly and add $r=j-2b\ge0$ single vertices.
+There are $a$ vertices in all, since
+\[
+ r+\sum_{i=1}^b m_i=r+2b+\sum_{k\ge3}d_k=j+(a-j)=a.
+\]
+Choose a vertex $v$ in $C_1$. Join it to one vertex in each other
+clique and to each single vertex. Call the resulting connected graph
+$H$. Form its corona $G$ by adding, for every vertex $x$ of $H$, a
+new vertex $x'$ adjacent only to $x$. Then $G$ is connected of order
+$2a$. A maximal independent set takes exactly one of each pair
+$x,x'$, since if it misses both it can add $x'$. Hence $a_1=a$.
+
+For two colors the bridge observation of Goddard, Kuenzel and
+Melville \cite[\S2, p.~2 and \S3.1, p.~5]{bridge} applies.
+For all $k\ge2$ we use the corona observation of
+\cite[\S3.2, p.~7, before Theorem~3]{gkm}. A set $S$ induces a $k$-colorable
+graph in $G$ exactly when $|S\cap C_i|\le k$ for each $i$.
+Necessity follows from the cliques. For sufficiency color the selected
+vertices in each clique distinctly. If a joining edge has both ends
+selected with the same color, permute the colors in the clique away
+from $C_1$ to remove the conflict. Each such clique has just one
+joining edge. Color the selected single vertices and then the selected
+leaves, each time avoiding at most one color.
+
+Thus a maximal set includes every new leaf, all $r$ single vertices and
+exactly $\min(k,m_i)$ vertices from each clique. A deficit allows an
+addition, and these counts preclude any addition. Its order is
+\[
+                 a_k=a+r+\sum_{i=1}^b\min(k,m_i).
+\]
+This gives $a_2=a+j$. For $k\ge3$ the increase is the number of $i$
+with $m_i\ge k$. Since the list is nonincreasing, this is precisely
+the number of $i$ with $i\le d_k$, namely $d_k$.
+\end{proof}
+
+\begin{corollary}\label{cor:spectrum}
+For integers $4\le j\le a-2$, the chromatic numbers of connected
+well-hued graphs on $2a$ vertices with independence number $a$ and
+largest induced bipartite subgraph of order $a+j$ are exactly the
+integers in the interval
+\[
+ \left[2+\left\lceil\frac{a-j}{\lfloor j/2\rfloor}\right\rceil,
+             \ a-j+2\right].
+\]
+\end{corollary}
+\begin{proof}
+The chromatic number is the first $k$ with $a_k=2a$, hence two plus
+the length of the list in Theorem~\ref{thm:tails}. A list of length
+$\ell$ exists exactly when $\ell\le a-j\le\ell\lfloor j/2\rfloor$.
+Start with $\ell$ ones and distribute the remaining $a-j-\ell$ units
+from left to right, filling each part up to $\lfloor j/2\rfloor$
+before using the next.
+\end{proof}
+
+At the upper endpoint all parts are one. The base graph then consists
+of a clique of order $a-j+2$ with $j-2$ pendant vertices at $v$.
+Taking its corona repeats the attachment in the gap-three example of
+\cite[\S2.1, p.~5]{bklp}. For example, when $a=6$ and $j=4$ the
+list $(1,1)$ gives a four-vertex clique with two pendants.
+The list $(2)$ gives two triangles joined by one edge. Their coronas
+have the same first two orders $6,10$ and chromatic numbers $4$ and $3$,
+respectively.
+
+
+\paragraph{Verification.}
+The Lean theorem \texttt{result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/83b74a6eb09f2892bb456fd64d180537f7474f77/D5/S3/Combinatorics/Graph/Products/BoyerWellHuedFirstGap.lean}{\texttt{BoyerWellHuedFirstGap.lean}}
+proves connected existence at order $2a$ with the two prescribed
+values and uniform maximal orders for every $k\ge1$.
+For the single clique of size $m=a-j+2$ with $r=j-2$ pendants,
+\texttt{maximal\_card\_at\_least\_two} gives
+$m+2r+\min(k,m)$ in the corona for $k\ge2$.
+The partition criterion and chromatic interval have written proofs
+above. The accompanying \texttt{check.py} tests every induced subgraph
+of each constructed example for $a=6,7$ in the stated range.
+
+\begin{thebibliography}{9}
+\bibitem{bklp}
+G.~Boyer, K.~Kuenzel, J.~Lyle and R.~Pellico,
+\emph{Well-hued graphs with first difference two},
+\href{https://arxiv.org/pdf/2506.04993v1}{arXiv:2506.04993v1} (2025).
+\bibitem{bridge}
+W.~Goddard, K.~Kuenzel and E.~Melville,
+\emph{Graphs in which all maximal bipartite subgraphs have the same order},
+\href{https://doi.org/10.1007/s00010-020-00700-x}{Aequationes Mathematicae
+\textbf{94} (2020), 1241--1255}.
+\href{https://arxiv.org/pdf/1909.07503v1}{arXiv:1909.07503v1}.
+\bibitem{gkm}
+W.~Goddard, K.~Kuenzel and E.~Melville,
+\emph{Well-hued graphs}, Discrete Applied Mathematics \textbf{320}
+(2022), 370--380.
+\href{https://doi.org/10.1016/j.dam.2022.06.010}{doi:10.1016/j.dam.2022.06.010}.
+\href{https://people.computing.clemson.edu/~goddard/papers/wellhued.pdf}{Author version}, pp.~4--5, 7.
+\bibitem{hajnal}
+A.~Hajnal, \emph{A Theorem on $k$-Saturated Graphs},
+Canadian Journal of Mathematics \textbf{17} (1965), 720--724.
+\href{https://doi.org/10.4153/CJM-1965-072-1}{doi:10.4153/CJM-1965-072-1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

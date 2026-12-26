@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-26"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap?version=3"
+license: "CC-BY-4.0"

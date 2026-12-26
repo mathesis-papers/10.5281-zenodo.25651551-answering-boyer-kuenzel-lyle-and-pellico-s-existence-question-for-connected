@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 61276,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "9a6e9a7fd829166502ce22fb5510d2d44fe820b90de8b5687b9eeea2c3aa0de3",
+      "sha256": "9a6e9a7fd829166502ce22fb5510d2d44fe820b90de8b5687b9eeea2c3aa0de3"
+    },
+    "source": {
+      "bytes": 6435,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "03eedcbad1909ae5d0f30d4ba9045de20c7a220d8274c2df79a91439a2dcd641",
+      "sha256": "03eedcbad1909ae5d0f30d4ba9045de20c7a220d8274c2df79a91439a2dcd641"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Boyer, Kuenzel, Lyle and Pellico's existence question (arXiv:2506.04993v1, §5, p. 22) by constructing connected well-hued graphs on 2a vertices with a₁ = a and a₂ = a + j for every 4 ≤ j ≤ a − 2. At this order the successive positive differences after a₂ are exactly the partitions of a − j with largest part at most ⌊j/2⌋. Three maximum independent sets give the bound, and coronas of cliques joined by bridges realize every admissible partition.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "83b74a6eb09f2892bb456fd64d180537f7474f77",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/83b74a6eb09f2892bb456fd64d180537f7474f77/D5/S3/Combinatorics/Graph/Products/BoyerWellHuedFirstGap.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 61276,
+      "sha256": "9a6e9a7fd829166502ce22fb5510d2d44fe820b90de8b5687b9eeea2c3aa0de3",
+      "url": "/api/v1/collected-papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-26T08:22:41.062688784Z",
+    "record": "boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap",
+    "repository_name": "10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected",
+    "source": {
+      "bytes": 6435,
+      "sha256": "03eedcbad1909ae5d0f30d4ba9045de20c7a220d8274c2df79a91439a2dcd641",
+      "url": "/api/v1/collected-papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap/files/source?version=3"
+    },
+    "title": "Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-26T08:22:41.062688784Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap"
+  }
+}
