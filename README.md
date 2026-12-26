@@ -5,13 +5,15 @@
 We answer Boyer, Kuenzel, Lyle and Pellico's existence question (arXiv:2506.04993v1, §5, p. 22) by constructing connected well-hued graphs on 2a vertices with a₁ = a and a₂ = a + j for every 4 ≤ j ≤ a − 2. At this order the successive positive differences after a₂ are exactly the partitions of a − j with largest part at most ⌊j/2⌋. Three maximum independent sets give the bound, and coronas of cliques joined by bridges realize every admissible partition.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25651552](https://doi.org/10.5281/zenodo.25651552)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25651551](https://doi.org/10.5281/zenodo.25651551)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap](https://mathesis-omega-research.apps.chrono-ai.fun/papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap?version=3
+Haobo Ma, Wenlin Zhang (2026). Answering Boyer, Kuenzel, Lyle and Pellico's existence question for connected well-hued graphs with a₂ = a₁ + j, 4 ≤ j ≤ a₁ − 2. Mathesis, version 3. https://doi.org/10.5281/zenodo.25651552
 
 ## Statement progress
 
